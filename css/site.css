@@ -117,6 +117,7 @@ p{text-wrap:pretty}
 .sect.plain + .sect.plain > .wrap{border-top:1px solid var(--line);padding-top:var(--space)}
 .sect h2,.sect-heading{font-size:clamp(1.6rem,2.6vw,2.1rem)}
 .sect-text{margin-top:.5rem;color:var(--muted);max-width:60ch}
+.sect-wide .sect-text{max-width:none}
 .sep{display:none}
 
 /* section title in a left rail, content to its right */

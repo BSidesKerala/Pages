@@ -18,13 +18,15 @@
 <style>
   .page-hero.cfp-hero {
     background-image: linear-gradient(rgba(5, 2, 8, 0.72), rgba(5, 2, 8, 0.72)), url('../img/gallery/cover-image/call-for-paper.jpg');
-    background-position: center, center;
+    background-position: center, center 70%;
     background-size: cover, cover;
+    min-height: min(64vh, 560px);
   }
   @media (max-width: 820px) {
     .page-hero.cfp-hero {
       background-image: linear-gradient(rgba(5, 2, 8, 0.72), rgba(5, 2, 8, 0.72)), url('../img/gallery/cover-image/call-for-paper.jpg');
       background-position: center, center;
+      min-height: min(60vh, 460px);
     }
   }
 </style>
@@ -61,6 +63,14 @@
   </div>
 </section>
 <section class="sect plain">
+  <div class="wrap sect-wide">
+    <h2>About the call for papers</h2>
+    <p class="sect-text">BSides Kerala is a community security conference, and its programme comes from the people who submit to it. The call for papers (CFP) and call for workshops (CFW) are open to anyone with original security work to share, including researchers, practitioners, students and first-time speakers.</p>
+    <p class="sect-text">Proposals are read by the CFP review board listed below. We favour technical depth and practical takeaways: new research, tools you have built, techniques you have tested in the field, and honest accounts of what went wrong. Vendor pitches and product demos are not a good fit.</p>
+    <p class="sect-text">A good proposal says what the audience will learn, what is new in your work, and how much background attendees need to follow it.</p>
+  </div>
+</section>
+<section class="sect plain">
   <div class="wrap">
     <h2>Topics</h2>
     <p class="sect-text">We encourage people from all areas of security to consider submitting to the CFP/CFW. We're looking for talks and hands-on workshops covering:</p>
@@ -79,7 +89,12 @@
         <li>Security Operations</li>
         <li>SCADA &amp; Industrial Automation</li>
         <li>Policy, Risk</li>
-        <li>AI and ML</li>
+        <li>AI and ML Security</li>
+        <li>AI for Offensive Security</li>
+        <li>AI for Defensive Security</li>
+        <li>Agentic AI Security</li>
+        <li>LLM Security &amp; Prompt Injection</li>
+        <li>AI Red Teaming</li>
         <li>Lessons Learned</li>
         <li>Something You Have Built</li>
         <li>Other Community Topics</li>

@@ -1,0 +1,130 @@
+/* BSides Kerala 2027: Branding & Logos page */
+
+.brand-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.brand-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+}
+
+.brand-preview img {
+  max-height: 260px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.brand-info h2 {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+}
+
+.brand-tagline {
+  margin-top: .5rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.brand-desc {
+  margin-top: .75rem;
+  color: var(--muted);
+  max-width: 52ch;
+}
+
+.brand-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.brand-download {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.brand-download svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+/* Color palette & typography section */
+.brand-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.swatch {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.swatch-chip {
+  height: 84px;
+  border-bottom: 1px solid var(--line);
+}
+
+.swatch-body {
+  padding: .8rem 1rem .9rem;
+}
+
+.swatch-body strong {
+  display: block;
+  font-size: 1.0625rem;
+  line-height: 1.2;
+}
+
+.swatch-body code {
+  display: inline-block;
+  margin-top: .25rem;
+  font-size: .95rem;
+  color: var(--muted);
+}
+
+.brand-guidelines {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--wash);
+  border-left: 5px solid var(--sun);
+  border-radius: var(--r);
+}
+
+.brand-guidelines p + p {
+  margin-top: .5rem;
+}
+
+@media (max-width: 820px) {
+  .brand-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .brand-preview {
+    min-height: 200px;
+  }
+
+  .brand-preview img {
+    max-height: 220px;
+  }
+}
+
+@media (max-width: 600px) {
+  .brand-download {
+    width: 100%;
+    justify-content: center;
+  }
+}
